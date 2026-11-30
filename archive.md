@@ -2,6 +2,11 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-11-30 | [https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/) |
+| 2026-11-30 | [https://importai.substack.com/p/import-ai-474-platonic-mindspace](https://importai.substack.com/p/import-ai-474-platonic-mindspace) |
+| 2026-11-30 | [https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html](https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html) |
+| 2026-11-30 | [https://importai.substack.com/p/import-ai-483-googles-self-healing](https://importai.substack.com/p/import-ai-483-googles-self-healing) |
+| 2026-11-30 | [https://importai.substack.com/p/import-ai-465-open-vs-closed-gaps](https://importai.substack.com/p/import-ai-465-open-vs-closed-gaps) |
 | 2026-11-25 | [https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/](https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/) |
 | 2026-11-25 | [https://www.theatlantic.com/technology/2026/11/ai-agents-holiday-shopping-muse/689587/?utm_source=feed](https://www.theatlantic.com/technology/2026/11/ai-agents-holiday-shopping-muse/689587/?utm_source=feed) |
 | 2026-11-25 | [https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html](https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html) |
