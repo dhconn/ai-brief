@@ -2,6 +2,11 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-02 | [https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/) |
+| 2026-12-02 | [https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) |
+| 2026-12-02 | [https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) |
+| 2026-12-02 | [https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/) |
+| 2026-12-02 | [https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) |
 | 2026-11-30 | [https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/) |
 | 2026-11-30 | [https://importai.substack.com/p/import-ai-474-platonic-mindspace](https://importai.substack.com/p/import-ai-474-platonic-mindspace) |
 | 2026-11-30 | [https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html](https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html) |
