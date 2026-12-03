@@ -2,6 +2,9 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-03 | [https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html](https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html) |
+| 2026-12-03 | [https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) |
+| 2026-12-03 | [https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html](https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html) |
 | 2026-12-02 | [https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/) |
 | 2026-12-02 | [https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) |
 | 2026-12-02 | [https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) |
