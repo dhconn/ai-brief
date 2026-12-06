@@ -2,6 +2,7 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-06 | [https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) |
 | 2026-12-04 | [https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html) |
 | 2026-12-04 | [https://www.noemamag.com/intellectual-debt-after-generative-ai](https://www.noemamag.com/intellectual-debt-after-generative-ai) |
 | 2026-12-03 | [https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html](https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html) |
