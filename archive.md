@@ -2,6 +2,10 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-08 | [https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) |
+| 2026-12-08 | [https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html](https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html) |
+| 2026-12-08 | [https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/) |
+| 2026-12-08 | [https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html](https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html) |
 | 2026-12-08 | [https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html](https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html) |
 | 2026-12-08 | [https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
 | 2026-12-06 | [https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) |
