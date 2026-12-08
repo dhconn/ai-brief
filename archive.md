@@ -2,6 +2,8 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-08 | [https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html](https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html) |
+| 2026-12-08 | [https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
 | 2026-12-06 | [https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) |
 | 2026-12-04 | [https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html) |
 | 2026-12-04 | [https://www.noemamag.com/intellectual-debt-after-generative-ai](https://www.noemamag.com/intellectual-debt-after-generative-ai) |
