@@ -2,6 +2,10 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-10 | [https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed](https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed) |
+| 2026-12-10 | [https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed) |
+| 2026-12-10 | [https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
+| 2026-12-10 | [https://www.understandingai.org/p/the-ai-encryption-scare-explained](https://www.understandingai.org/p/the-ai-encryption-scare-explained) |
 | 2026-12-08 | [https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) |
 | 2026-12-08 | [https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html](https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html) |
 | 2026-12-08 | [https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/) |
