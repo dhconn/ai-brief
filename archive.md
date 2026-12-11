@@ -2,6 +2,8 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-11 | [https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-11 | [https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/?utm_source=feed) |
 | 2026-12-10 | [https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed](https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed) |
 | 2026-12-10 | [https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed) |
 | 2026-12-10 | [https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
