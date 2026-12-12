@@ -2,6 +2,10 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-12 | [https://importai.substack.com/p/import-ai-484-semi-autonomous-ai](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) |
+| 2026-12-12 | [https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
+| 2026-12-12 | [https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy](https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy) |
+| 2026-12-12 | [https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
 | 2026-12-11 | [https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
 | 2026-12-11 | [https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/?utm_source=feed) |
 | 2026-12-10 | [https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed](https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed) |
