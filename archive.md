@@ -2,6 +2,7 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-14 | [https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed](https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed) |
 | 2026-12-13 | [https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html](https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html) |
 | 2026-12-12 | [https://importai.substack.com/p/import-ai-484-semi-autonomous-ai](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) |
 | 2026-12-12 | [https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
