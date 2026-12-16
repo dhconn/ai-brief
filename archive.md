@@ -2,6 +2,7 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-16 | [https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/) |
 | 2026-12-15 | [https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
 | 2026-12-15 | [https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html](https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html) |
 | 2026-12-14 | [https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed](https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed) |
