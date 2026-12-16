@@ -2,6 +2,12 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-16 | [https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-16 | [https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
+| 2026-12-16 | [https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
+| 2026-12-16 | [https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html) |
+| 2026-12-16 | [https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-16 | [https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed](https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed) |
 | 2026-12-16 | [https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/) |
 | 2026-12-15 | [https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
 | 2026-12-15 | [https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html](https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html) |
