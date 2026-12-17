@@ -2,6 +2,10 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-17 | [https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-17 | [https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) |
+| 2026-12-17 | [https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) |
+| 2026-12-17 | [https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed) |
 | 2026-12-16 | [https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
 | 2026-12-16 | [https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
 | 2026-12-16 | [https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
