@@ -2,6 +2,10 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-18 | [https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math](https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math) |
+| 2026-12-18 | [https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html) |
+| 2026-12-18 | [https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) |
+| 2026-12-18 | [https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html) |
 | 2026-12-17 | [https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
 | 2026-12-17 | [https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) |
 | 2026-12-17 | [https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) |
