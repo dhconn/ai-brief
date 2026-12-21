@@ -2,6 +2,8 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-21 | [https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html](https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html) |
+| 2026-12-21 | [https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/) |
 | 2026-12-19 | [https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/?utm_source=feed](https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/?utm_source=feed) |
 | 2026-12-18 | [https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math](https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math) |
 | 2026-12-18 | [https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html) |
