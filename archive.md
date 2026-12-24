@@ -2,6 +2,9 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-24 | [https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed](https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed) |
+| 2026-12-24 | [https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/?utm_source=feed](https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/?utm_source=feed) |
+| 2026-12-24 | [https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed) |
 | 2026-12-23 | [https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/?utm_source=feed](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/?utm_source=feed) |
 | 2026-12-23 | [https://www.theatlantic.com/culture/2026/12/2026-best-illustrations-photos/689778/?utm_source=feed](https://www.theatlantic.com/culture/2026/12/2026-best-illustrations-photos/689778/?utm_source=feed) |
 | 2026-12-23 | [https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) |
