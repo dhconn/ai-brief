@@ -2,6 +2,7 @@
 
 | Date Added | Story URL |
 |:---|:---|
+| 2026-12-26 | [https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed) |
 | 2026-12-25 | [https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html) |
 | 2026-12-24 | [https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed](https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed) |
 | 2026-12-24 | [https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/?utm_source=feed](https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/?utm_source=feed) |
